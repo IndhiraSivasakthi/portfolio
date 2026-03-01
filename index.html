@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Indhira Sivasakthi J - Fullstack Developer based in Puducherry. Expertise in Java, Spring Boot, React, Angular and MySQL,  Crafting scalable web applications." />
+    <meta name="keywords"
+        content="Indhira Sivasakthi, Fullstack Developer, Java Developer, Spring Boot, React Developer,  Puducherry, Software Engineer, Portfolio" />
+    <meta name="author" content="Indhira Sivasakthi J" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Indhira Sivasakthi J | Fullstack Developer" />
+    <meta property="og:description"
+        content="Explore the portfolio of Indhira Sivasakthi J, a Fullstack Developer specializing in modern web technologies." />
+    <meta property="og:image" content="assets/profile.jpg" />
+    <meta property="og:url" content="https://github.com/IndhiraSivasakthi/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Indhira Sivasakthi J | Fullstack Developer" />
+    <meta name="twitter:description"
+        content="Explore the portfolio of Indhira Sivasakthi J, a Fullstack Developer specializing in modern web technologies." />
+    <meta name="twitter:image" content="assets/profile.jpg" />
+
+    <title>Indhira Sivasakthi J | Fullstack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Boxicons for icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <!-- ============ BACKGROUND ANIMATION ============ -->
+    <div class="bg-animation">
+        <div class="blob blob-p1"></div>
+        <div class="blob blob-p2"></div>
+        <div class="blob blob-p3"></div>
+        <div class="bg-noise"></div>
+    </div>
+
+    <!-- ============ CURSOR FOLLOWER ============ -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ============ LOADER ============ -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <p class="loader-text">Loading...</p>
+        </div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+           
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+                <li><a href="#education" class="nav-link" data-nav="education">Education</a></li>
+                <li><a href="#skills" class="nav-link" data-nav="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-nav="projects">Projects</a></li>
+                <li><a href="#experience" class="nav-link" data-nav="experience">Experience</a></li>
+                <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="bx bx-moon" id="themeIcon"></i>
+                </button>
+                <a href="Indhira_Sivasakthi_Resume.pdf" download class="btn btn-primary btn-sm">
+                    <i class="bx bx-download"></i> Resume
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up">
+                <br>
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for work
+                </div>
+
+                <h1 class="hero-title">
+                    Hi, I'm <span class="hero-name gradient-text">Indhira Sivasakthi J</span>
+                </h1>
+
+                <div class="hero-typewriter">
+                    <span>I build </span>
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+
+                <p class="hero-description">
+                    Aspiring Java Full Stack Developer skilled in Java, Spring Boot, React, 
+                    and SQL with practical experience through internships and academic projects.
+                     I have built full-stack applications and AI-based systems, focusing on clean
+                      architecture, REST APIs, and database management. Passionate about developing 
+                      scalable and user-centric solutions.               
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        Let's Talk <i class="bx bx-chat"></i>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span><span>+</span>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="6">0</span><span>+</span>
+                        <p>Months Exp</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span><span>+</span>
+                        <p>Internships</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-animation" data-aos="fade-left">
+                <div class="animated-blob blob1"></div>
+                <div class="animated-blob blob2"></div>
+                <div class="animated-blob blob3"></div>
+                <div class="animated-shape shape1"></div>
+                <div class="animated-shape shape2"></div>
+                <div class="animated-shape shape3"></div>
+                <div class="animated-shape shape4"></div>
+           </div>
+            <div class="scroll-indicator" onclick="scrollToSection()">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">
+                <i class="bx bx-chevron-down"></i>
+            </div>
+        </div>
+
+        <script>
+        function scrollToSection() {
+            document.getElementById("about").scrollIntoView({
+                behavior: "smooth"
+            });
+}
+</script>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-col" data-aos="fade-right">
+                    <div class="about-img-wrapper">
+                        <img src="assets/about.jpg" alt="About Me" class="about-img" />
+                        <div class="about-experience-card">
+                            <span class="exp-number">6+</span>
+                            <span class="exp-label">Months of Experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content-col" data-aos="fade-left">
+                    <h3>Building Scalable Full Stack Solutions</h3>
+                    <p class="about-text">
+                        Java Full Stack Developer passionate about designing and developing
+                        robust, scalable web applications using Java, Spring Boot, React, and modern
+                        database technologies. Experienced in building real-world applications
+                        through impactful internships and academic projects.
+                    </p>
+                    <p class="about-text">
+                        Strong expertise in RESTful API development, database architecture,
+                        and responsive frontend design. Focused on writing clean, maintainable
+                        code and delivering performance-driven, user-centric enterprise solutions.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Indhira Sivasakthi J</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Role:</span>
+                            <span class="info-value">Fullstack Developer</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">sivasakthiindhira@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone:</span>
+                            <span class="info-value">+91 9514491856</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Puducherry, India</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Status:</span>
+                            <span class="info-value available">Available</span>
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section class="education section" id="education">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Academic Background</span>
+                <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+            </div>
+
+            <div class="timeline-container">
+
+                <!-- Entry 1: Bachelor's Degree -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot edu-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-top">
+                            <div>
+                                <span class="timeline-date">2022 – 2025</span>
+                                <h3 class="timeline-title">B.Tech Computer Science Engineering</h3>
+                                <p class="timeline-org">Puducherry Technological University</p>
+                                <p class="timeline-desc">
+                                    <i class="bx bx-map"></i> Puducherry
+                                </p>
+                            </div>
+                            <span class="edu-badge">8.5 CGPA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Entry 2: Diploma -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot edu-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-top">
+                            <div>
+                                <span class="timeline-date">2019 – 2022</span>
+                                <h3 class="timeline-title">Diploma in Computer Engineering</h3>
+                                <p class="timeline-org">Womens Polytechnic College</p>
+                                <p class="timeline-desc">
+                                    <i class="bx bx-map"></i> Puducherry
+                                </p>
+                            </div>
+                            <span class="edu-badge edu-badge--blue">94%</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+            </div>
+
+            <!-- Skills content will be added -->
+            <div class="skills-tabs" data-aos="fade-up">
+                <button class="tab-btn active" data-tab="frontend">Frontend</button>
+                <button class="tab-btn" data-tab="backend">Backend</button>
+                <button class="tab-btn" data-tab="tools">Tools & Others</button>
+            </div>
+
+            <div class="skills-content">
+                <div class="tab-panel active" id="frontend">
+                    <div class="skills-grid">
+                        <!-- Skill cards will be injected by JS -->
+                    </div>
+                </div>
+                <div class="tab-panel" id="backend">
+                    <div class="skills-grid">
+                        <!-- Skill cards will be injected by JS -->
+                    </div>
+                </div>
+                <div class="tab-panel" id="tools">
+                    <div class="skills-grid">
+                        <!-- Skill cards will be injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            </div>
+
+            <div class="projects-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="AI/ML">AI/ML</button>
+                <button class="filter-btn" data-filter="Fullstack">Fullstack</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project cards will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE SECTION ============ -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Work & Training</span>
+                <h2 class="section-title">My <span class="gradient-text">Experience</span></h2>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Entry 1: VCodez Internship -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-top">
+                            <div>
+                                <span class="timeline-date">May 2025 – July 2025</span>
+                                <h3 class="timeline-title">Full Stack Developer Intern</h3>
+                                <p class="timeline-org">VCodez</p>
+                                <p class="timeline-desc">
+                                    <i class="bx bx-map"></i> Remote (Chennai)
+                                </p>
+                            </div>
+                        </div>
+                        <p class="timeline-desc">
+                            Developed Warehouse Management System using Angular, Spring Boot & MySQL. Implemented role-based access control and QR code tracking, reducing stock errors by 25%.
+                        </p>
+                    </div>
+                </div>
+                <!-- Entry 2: National Instruments Innovation Center Internship -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-top">
+                            <div>
+                                <span class="timeline-date">May 2024 – June 2024</span>
+                                <h3 class="timeline-title">Machine Learning Intern</h3>
+                                <p class="timeline-org">National Instruments Innovation Center</p>
+                                <p class="timeline-desc">
+                                    <i class="bx bx-map"></i> Remote
+                                </p>
+                            </div>
+                        </div>
+                        <p class="timeline-desc">
+                            Built a machine learning model to predict the likelihood of heart disease using patient health data. 
+                            Experimented with multiple algorithms such as Logistic Regression and Random Forest, 
+                            and developed a simple visualization tool to assess and display patient risk levels.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Entry 2: ONGC Internship -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-top">
+                            <div>
+                                <span class="timeline-date">May 2023 – June 2023</span>
+                                <h3 class="timeline-title">AI/ML Intern</h3>
+                                <p class="timeline-org">Oil and Natural Gas Corporation (ONGC)</p>
+                                <p class="timeline-desc">
+                                    <i class="bx bx-map"></i> Hybrid (Karaikal)
+                                </p>
+                            </div>
+                        </div>
+                        <p class="timeline-desc">
+                            Developed AI-based PPE detection system using YOLOv5 for safety equipment monitoring. Achieved 20% higher detection accuracy compared to manual methods.
+                        </p>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's build something amazing together</h3>
+                    <p>Feel free to reach out for collaborations, freelance work, or just a friendly hello!</p>
+
+                    <div class="contact-cards">
+                        <a href="mailto:sivasakthiindhira@gmail.com" class="contact-card">
+                            <i class="bx bx-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p>sivasakthiindhira@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="tel:+919514491856" class="contact-card">
+                            <i class="bx bx-phone"></i>
+                            <div>
+                                <span>Phone</span>
+                                <p>+91 9514491856</p>
+                            </div>
+                        </a>
+                        <div class="contact-card">
+                            <i class="bx bx-map"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Puducherry, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/IndhiraSivasakthi/" target="_blank" class="social-link" aria-label="GitHub"><i
+                                class="bx bxl-github"></i></a>
+                        <a href="https://www.linkedin.com/in/j-indhira-sivasakthi-b50209334/" target="_blank" class="social-link" aria-label="LinkedIn"><i
+                                class="bx bxl-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <span>Send Message</span>
+                            <i class="bx bx-send"></i>
+                        </button>
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <p>Crafted with <i class="bx bxs-heart"></i> by <strong>Indhira Sivasakthi J</strong></p>
+                <p class="footer-copy">&copy; <span id="year"></span> All rights reserved.</p>
+            </div>
+        </div>
+        <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+            <i class="bx bx-up-arrow-alt"></i>
+        </a>
+    </footer>
+
+    <!-- ============ SCRIPTS ============ -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
