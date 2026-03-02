@@ -24,7 +24,7 @@ Includes the following sections:
 - Skills
 - Education 
 - Projects
-- -Experience
+- Experience
 - Contact  
 - Download Resume  
 
@@ -69,26 +69,8 @@ Implemented:
 
 ---
 
-### 5️⃣ Skills Section
-
-Clearly displays my technical stack:
-
-#### 💻 Frontend
-- HTML5  
-- CSS3  
-- JavaScript  
-- React  
-
-#### ⚙️ Backend
-- Java  
-- Spring Boot  
-
-#### 🗄️ Database
-- MySQL  
-
----
-
-### 6️⃣ Additional Enhancements
+ 
+### 5️⃣ Additional Enhancements
 
 🎯 Subtle Micro-Interactions
 - Button Hover Effects  
@@ -133,7 +115,9 @@ Steps followed:
 ## 📬 Contact
 
 👩‍💻 GitHub: https://github.com/IndhiraSivasakthi  
+
 📧 Email: sivasakthiindhira@gmail.com
+
 💼 LinkedIn: https://www.linkedin.com/in/j-indhira-sivasakthi-b50209334/
 
 ---
