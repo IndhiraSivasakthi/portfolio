@@ -21,8 +21,10 @@ Smooth navigation to different sections.
 
 Includes the following sections:
 - About  
-- Skills  
-- Projects  
+- Skills
+- Education 
+- Projects
+- -Experience
 - Contact  
 - Download Resume  
 
@@ -131,8 +133,8 @@ Steps followed:
 ## 📬 Contact
 
 👩‍💻 GitHub: https://github.com/IndhiraSivasakthi  
-📧 Email: (Add your email here)  
-💼 LinkedIn: (Add your LinkedIn profile link)  
+📧 Email: sivasakthiindhira@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/j-indhira-sivasakthi-b50209334/
 
 ---
 
