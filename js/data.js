@@ -68,21 +68,25 @@ const levelWidths = {
 
 // ── Projects Data ────────────────────────────
 const projectsData = [
+
   {
-    title: "Fake News Detection System",
-    category: "AI/ML",
-    desc: "Designed a hybrid transformer-based fake news detection system leveraging RoBERTa, Graph Neural Networks (GNN), and Hierarchical Attention Networks (HAN) for advanced contextual analysis. Implemented multilingual support, integrated BART-based text summarization, and performed sentiment analysis for enhanced content evaluation. Developed speech-to-text input functionality and integrated a Telegram bot using Flask REST APIs for real-time interaction. Achieved 99.77% accuracy on the ISOT dataset and 97.48% on the WeLFake dataset.",    image: "assets/projects/fake-news.png",
-    tags: ["Python", "Flask", "RoBERTa", "GNN", "Telegram Bot", "BART"],
-    liveUrl: "#",
-    codeUrl: "https://github.com/IndhiraSivasakthi/FAKE-NEWS-DETECTION-USING-HYBRID-TRANSFORMER--BASED-MODEL",
+  title: "ResearchGenie AI",
+  category: "Fullstack",
+  desc: "Developed a full-stack AI-powered Chrome Extension and Web Application for real-time text analysis and intelligent content summarization. Integrated Gemini API to generate concise summaries, bullet points, and key insights from web content, reducing manual reading effort by approximately 60%. Built backend services using Spring Boot and implemented interactive frontend features with JavaScript, including copy-to-clipboard and downloadable outputs. Deployed the application using Docker on Render with dual support for both Chrome Extension and Web App interfaces.",
+  image: "assets/projects/research-genie-ai.png",
+  tags: ["Java", "Spring Boot", "JavaScript", "Gemini API", "Chrome Extension API", "Docker", "Render"],
+  liveUrl: "https://research-genie-ai.onrender.com/",
+  codeUrl: "https://github.com/IndhiraSivasakthi/Research-Genie-Ai",
   },
-  {
-    title: "Ride Sharing Application",
-    category: "Fullstack",
-    desc: "Developed a full-stack ride-sharing application with secure user authentication, ride booking, and payment modules. Built RESTful APIs using Spring Boot and implemented CRUD operations for users, drivers, rides, and bookings. Managed data persistence with Hibernate and MySQL to ensure secure and efficient database handling. Integrated fare calculation and feedback modules to enhance overall user experience and system reliability.",    image: "assets/projects/ride-sharing.png",
-    tags: ["React", "Spring Boot", "Hibernate", "MySQL"],
-    liveUrl: "#",
-    codeUrl: "https://github.com/IndhiraSivasakthi/Ride-Sharing-Application-Using-React-and-Hibernate",
+
+   {
+  title: "EcoTrack – Personal Carbon Footprint Tracker",
+  category: "Fullstack",
+  desc: "Developed a full-stack web application to monitor and analyze users' carbon footprints based on daily activities such as transportation, food consumption, and energy usage. Implemented secure JWT-based user authentication and designed RESTful APIs using Spring Boot for activity tracking and data management. Built an interactive React dashboard with charts and analytics to visualize CO₂ emissions, trends, and eco scores for better environmental awareness. Integrated PostgreSQL for reliable data persistence and deployed the application using Docker and Render for scalable cloud hosting.",
+  image: "assets/projects/ecotrack.png",
+  tags: ["React.js", "Bootstrap", "Spring Boot", "PostgreSQL", "JWT", "Docker", "Render"],
+  liveUrl: "https://ecotrack-personal-carbon-footprint-jyha.onrender.com/",
+  codeUrl: "https://github.com/IndhiraSivasakthi/EcoTrack-Personal-Carbon-Footprint-Tracker",
   },
   {
     title: " Brunt-Reversal-Just-In-Time-Glitch-Prophecy (Warehouse Management System)",
@@ -101,15 +105,14 @@ const projectsData = [
     liveUrl: "#",
     codeUrl: "https://github.com/IndhiraSivasakthi/-Safety-Equipment-Detection-Using-Yolov5-For-Industrial-Surveillance",
   },
-  {
-  title: "Heart Disease Prediction using Machine Learning",
-  category: "AI/ML",
-  desc: "Machine learning-based heart disease prediction system developed during National Instruments Innovation Center internship. Trained and evaluated models including Logistic Regression and Random Forest on patient health datasets to predict disease likelihood. Implemented a simple risk visualization interface for better interpretation of results.",
-  image: "assets/projects/heart-disease-prediction.png",
-  tags: ["Python", "Scikit-learn", "Machine Learning", "Data Analysis"],
-  liveUrl: "#",
-  codeUrl: "https://github.com/IndhiraSivasakthi/Heart-Disease-Prediction-using-Machine-Learning",
-},
+    {
+    title: "Fake News Detection System",
+    category: "AI/ML",
+    desc: "Designed a hybrid transformer-based fake news detection system leveraging RoBERTa, Graph Neural Networks (GNN), and Hierarchical Attention Networks (HAN) for advanced contextual analysis. Implemented multilingual support, integrated BART-based text summarization, and performed sentiment analysis for enhanced content evaluation. Developed speech-to-text input functionality and integrated a Telegram bot using Flask REST APIs for real-time interaction. Achieved 99.77% accuracy on the ISOT dataset and 97.48% on the WeLFake dataset.",    image: "assets/projects/fake-news.png",
+    tags: ["Python", "Flask", "RoBERTa", "GNN", "Telegram Bot", "BART"],
+    liveUrl: "#",
+    codeUrl: "https://github.com/IndhiraSivasakthi/FAKE-NEWS-DETECTION-USING-HYBRID-TRANSFORMER--BASED-MODEL",
+  },
 ];
 
 
